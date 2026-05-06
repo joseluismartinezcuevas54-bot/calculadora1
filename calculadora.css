@@ -1,0 +1,65 @@
+:root {
+    --bg-color: #1d2025;
+    --card-bg: #22252d;
+    --text-color: #ffffff;
+    --accent-color: #27e1ce; /* Color verde Neón */
+    --operator-color: #f0595f; /* Color rojizo */
+}
+
+body {
+    background-color: var(--bg-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.calculator-card {
+    background: var(--card-bg);
+    width: 320px;
+    padding: 25px;
+    border-radius: 30px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+
+.display {
+    text-align: right;
+    margin-bottom: 20px;
+    padding: 20px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 20px;
+    min-height: 80px;
+}
+
+#previous-op { color: #888; font-size: 1rem; min-height: 1.2rem; }
+#current-op { color: var(--text-color); font-size: 2.5rem; font-weight: bold; overflow: hidden; }
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+button {
+    height: 60px;
+    border-radius: 15px;
+    border: none;
+    background: #292d36;
+    color: var(--text-color);
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+button:active { transform: scale(0.95); background: #3a3f4b; }
+
+.btn-operator { color: var(--operator-color); }
+.btn-special { color: var(--accent-color); }
+.btn-equal { 
+    background: var(--accent-color); 
+    color: #1d2025; 
+}
+.btn-zero { grid-column: span 1; }
